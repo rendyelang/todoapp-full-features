@@ -5,12 +5,6 @@ import Navbar from "./components/Navbar";
 import CreateTodo from "./pages/CreateTodo";
 import Footer from "./components/Footer";
 
-function App() {
-  return (
-    <div className="bg-[#EEEEEE] min-h-screen font-poppins flex flex-col">
-      <Navbar />
-      <div className="flex-1">
-        <Router>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/create-todo" element={<CreateTodo />} />
